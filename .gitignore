@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+PLAN.md
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+output/
+data/
+*.sqlite*
+.coverage

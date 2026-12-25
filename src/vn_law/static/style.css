@@ -1,0 +1,33 @@
+:root { color-scheme: light; font-family: system-ui, 'Segoe UI', sans-serif; color: #172b3a; background: #f2f5f8; line-height: 1.65; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1060px; margin: 0 auto; padding: 2rem 1rem 4rem; }
+h1 { line-height: 1.25; font-size: clamp(1.7rem, 4vw, 2.4rem); }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.05rem; }
+header { border-bottom: 3px solid #126b68; padding-bottom: 1rem; margin-bottom: 1.5rem; }
+.badge { color: #135653; font-size: .8rem; font-weight: 700; letter-spacing: .07em; }
+aside, .warnings { background: #fff4d7; color: #674200; border-left: 4px solid #a16a00; padding: 1rem 1.3rem; }
+form, .evidence-card, #sources { background: white; padding: 1.4rem; margin: 1.5rem 0; border: 1px solid #cbd5df; border-radius: .6rem; }
+label { display: block; font-weight: 600; }
+input, select, textarea, button { font: inherit; }
+input, select, textarea { display: block; width: 100%; min-width: 0; padding: .65rem; margin: .35rem 0 1rem; border: 1px solid #687d8c; border-radius: .3rem; background: white; color: #172b3a; }
+textarea { min-height: 130px; resize: vertical; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .2rem 1rem; }
+button { cursor: pointer; padding: .65rem 1.1rem; border: 1px solid #135653; border-radius: .35rem; color: white; background: #135f5d; margin: .5rem 0; min-height: 44px; }
+button:hover { background: #093e3d; }
+button:disabled { cursor: wait; opacity: .65; }
+:focus-visible { outline: 3px solid #0969da; outline-offset: 3px; }
+summary { cursor: pointer; padding: .7rem .2rem; font-weight: 600; min-height: 44px; }
+pre, blockquote, .preserve { white-space: pre-wrap; overflow-wrap: anywhere; }
+pre { font-family: inherit; font-size: .95rem; max-height: 36rem; overflow: auto; background: #eef3f6; padding: 1rem; }
+blockquote { border-left: 3px solid #126b68; margin: 1rem 0; padding: .6rem 1rem; background: #f0f7f6; }
+.metadata, footer { color: #475b6c; font-size: .9rem; }
+#status { font-weight: 600; min-height: 1.7em; }
+.source-list { list-style: none; padding: 0; }
+.source-list li { display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #dce4ea; padding: .6rem 0; }
+.source-list button { flex-shrink: 0; }
+section:empty { display: none; }
+footer { border-top: 1px solid #cbd5df; padding-top: 1rem; margin-top: 2rem; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } .source-list li { display: block; } main { padding: 1rem .8rem 2rem; } form, .evidence-card, #sources { padding: 1rem; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
